@@ -1,4 +1,8 @@
+# Addition
 .streamlit/secrets.toml
+.streamlit/config.json
+data/user/*old*
+pages/deploy_agents.py
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

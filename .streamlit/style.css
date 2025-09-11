@@ -1,0 +1,48 @@
+/* ========================= Containers ========================= */
+
+.block-container {
+    margin-top: 2rem;
+    margin-bottom: 5rem;
+    margin-left: 2rem;
+    margin-right: 2rem;
+
+    padding-top: 0rem; 
+}
+
+[data-testid="stAppViewContainer"] [data-testid="stExpander"] > details > summary {
+    background-color: transparent !important;
+}
+
+[data-testid="stAppViewContainer"] [data-testid="stExpander"],
+[data-testid="stAppViewContainer"] [data-testid="stExpander"] > details {
+    
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    background-color: transparent !important;
+}
+
+
+[data-testid="stSidebarUserContent"] > [data-testid="stElementContainer"] > [data-testid="stPageLink"],
+[data-testid="stSidebarUserContent"] > [data-testid="stElementContainer"] > [data-testid="stExpander"] {
+    margin-left: 0px !important;
+    margin-left: 0px !important;
+}
+
+[data-testid="stExpander"] div[role="button"] details summary p {
+    padding-left: 50px !important;
+} 
+
+[data-testid="stSidebarUserContent"] [data-testid="stExpander"] > details > summary {
+    margin-left: 0px !important;
+} 
+
+/* ========================= Text styling ========================= */
+
+h1 {
+    font-size: 50px !important;
+}
+
+[data-testid="stSidebarUserContent"] h1 {
+    font-size: 24px !important;
+}
